@@ -7,6 +7,12 @@ name = "probtrunc_extraction"
 version = "0.1.0"
 description = "Model extraction attacks against fixed-point neural networks with probabilistic truncation."
 readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Jaeseung Baek" },
+    { name = "Dongwon Lee" },
+    { name = "Yongsoo Song" },
+]
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "numpy>=2.0.2,<3",

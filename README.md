@@ -111,3 +111,8 @@ python -m probtrunc_extraction score-liu --run-dir runs/liu/macro_pt
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## License
+
+This project is released under the [MIT License](LICENSE).
+The vendored baseline code under `baselines/liu2026/third_party/liu_extraction/` remains under its original upstream [MIT License](baselines/liu2026/third_party/liu_extraction/LICENSE).
